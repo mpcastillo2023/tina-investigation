@@ -17,4 +17,4 @@ Comprueba los datos básicos, revisa el estado y deja una nota para el siguiente
 
 ## Consejos
 
-No incluyas datos personales reales en la demo.
+No incluyas datos personales reales en la demo. prueba
