@@ -19,4 +19,6 @@ Define el código, la campaña, las fechas y, si aplica, el distribuidor asociad
 
 ## Consejos
 
-Usa códigos ficticios y comprueba la vigencia antes de compartir un ejemplo. prueba
+Usa códigos ficticios y comprueba la vigencia antes de compartir un ejemplo.
+
+![](/media/Screenshot-from-2026-11-25-18-20-00.png)
